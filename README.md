@@ -14,5 +14,5 @@ tb_uvm_top -> cnn_if -> agent (sequencer, driver, monitor) -> scoreboard (golden
     vivado -mode batch -source uvm_tb/run_xsim.tcl -tclargs cnn_base_test
     vivado -mode batch -source uvm_tb/run_xsim.tcl -tclargs cnn_corner_test
 
-## Result
+
 

@@ -15,4 +15,4 @@ tb_uvm_top -> cnn_if -> agent (sequencer, driver, monitor) -> scoreboard (golden
     vivado -mode batch -source uvm_tb/run_xsim.tcl -tclargs cnn_corner_test
 
 ## Result
-(add your log screenshot here: UVM_ERROR : 0)
+
